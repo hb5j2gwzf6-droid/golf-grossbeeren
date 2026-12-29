@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Großbeeren Golf</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Großbeeren">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0c3b27">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<style id="torstil">
+:root{color-scheme:light}
+*{box-sizing:border-box;margin:0}
+body{min-height:100dvh;background:#0c3b27;color:#fff;font:500 17px/1.4 -apple-system,system-ui,sans-serif;display:grid;place-items:center;padding:24px;-webkit-text-size-adjust:100%}
+form{width:100%;max-width:340px;display:grid;gap:14px}
+[hidden]{display:none!important}
+img{width:84px;height:84px;border-radius:20px;border:2px solid #fff}
+h1{font:800 32px/1.1 ui-rounded,-apple-system,system-ui,sans-serif}
+label{font-weight:600}
+input[name=passwort]{width:100%;height:54px;font:600 19px -apple-system,system-ui,sans-serif;padding:0 14px;border:0;border-radius:14px;background:#fff;color:#0a120d}
+.zeigen{display:flex;align-items:center;gap:10px;min-height:44px}
+.zeigen input{width:24px;height:24px;accent-color:#ffd21f}
+button{height:54px;border:0;border-radius:14px;background:#ffd21f;color:#0a120d;font:800 19px ui-rounded,-apple-system,system-ui,sans-serif}
+button:disabled{opacity:.6}
+input:focus-visible,button:focus-visible{outline:3px solid #ffd21f;outline-offset:3px}
+#meldung{min-height:24px;font-weight:700;color:#ffd21f}
+</style>
+</head>
+<body>
+<form id="tor" hidden>
+ <img src="icon-180.png" alt="">
+ <h1>Großbeeren Golf</h1>
+ <label for="passwort">Passwort</label>
+ <input id="passwort" name="passwort" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required>
+ <label class="zeigen"><input id="zeigen" type="checkbox">Passwort anzeigen</label>
+ <button id="los">Öffnen</button>
+ <p id="meldung" role="alert"></p>
+</form>
+<script src="platz.js"></script>
+<script src="tor.js"></script>
+</body>
+</html>
