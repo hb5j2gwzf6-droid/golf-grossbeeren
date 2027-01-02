@@ -1,4 +1,4 @@
-const CACHE = 'grossbeeren-5a10867226';
+const CACHE = 'grossbeeren-89455cae5a';
 const DATEIEN = ["./","index.html","tor.js","inhalt.json","platz.js","manifest.webmanifest","icon-180.png","icon-512.png"];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(CACHE).then(c => c.addAll(DATEIEN.map(d => new Request(d, { cache: 'reload' })))).then(() => self.skipWaiting())));
